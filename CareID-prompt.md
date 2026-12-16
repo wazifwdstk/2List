@@ -1,4 +1,4 @@
-Build a full-stack web application called **CareID**: a personal health profile website for people in Malaysia, with emergency family alerts, a Jane / John Doe family search, live hospital emergency department traffic by triage zone, hospital queue numbers and maps. It is a university project, so the code must be clean, well commented and easy for a student to run in VS Code.
+Build a full-stack web application called **CareID**: a personal health profile website for people in Malaysia, with emergency contact alerts, a Jane / John Doe contact search, live hospital emergency department traffic by triage zone, hospital queue numbers and maps. It is a university project, so the code must be clean, well commented and easy for a student to run in VS Code.
 
 ---
 
